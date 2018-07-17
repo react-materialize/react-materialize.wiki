@@ -1,3 +1,5 @@
+# `react-materialize@3.0.0-beta.0`
+
 Currently we only support version `0.100.2` of materialize-css (with jQuery).
 
 We would like to upgrade in two steps:
