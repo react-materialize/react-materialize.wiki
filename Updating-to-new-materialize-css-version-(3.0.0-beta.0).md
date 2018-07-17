@@ -4,8 +4,6 @@ We would like to upgrade in two steps:
 1. Update to the latest version `1.0.0-rc.2` (with jQuery methods).
 2. Replace jQuery methods with materialize-css
 
-```
-src
 ├── Autocomplete.js
 ├── Badge.js
 ├── Breadcrumb.js
@@ -49,5 +47,4 @@ src
 ├── Tabs.js
 ├── Tag.js
 ├── Toast.js
-└── UserView.js
-```
+├── UserView.js
