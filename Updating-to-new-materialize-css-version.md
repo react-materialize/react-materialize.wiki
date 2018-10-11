@@ -3,7 +3,7 @@
 Currently we only support version `0.100.2` of materialize-css (with jQuery).
 
 We would like to upgrade in two steps:
-1. Update to the latest version `1.0.0-rc.2` (with jQuery methods).
+1. Update to the latest version `1.0.0`
 2. Replace jQuery methods with materialize-css
 
 List of components that need to be checked:
